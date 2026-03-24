@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.log
+.cursor/swarm/legion/
+# 本地裁决与 transcript 勿入库（按需删除下行以强制跟踪）
+# *.pointer
