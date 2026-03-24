@@ -24,3 +24,7 @@ docs/cursor-governance/     # 桥接文档镜像与 PORTING 说明
 3. 在仓库根执行：`python .cursor/skills/hajimi-dog/skills_linter.py`。
 
 详见 `docs/cursor-governance/PORTING.zh-CN.md`。
+
+## 推送到 GitLab
+
+已在本目录执行 `git init` 与首次提交。接下来在 GitLab 建空仓库后，按 **`GITLAB.zh-CN.md`** 添加 `remote` 并 `git push`；可选 **子模块** 或 **整目录复制** 接入父项目。
